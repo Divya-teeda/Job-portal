@@ -1,0 +1,23 @@
+# Maven
+target/
+*.jar
+*.class
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Docker volumes (local)
+docker/volumes/
+
+# Env files
+.env
